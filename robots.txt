@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rymzl.github.io/MultPecasItaboa/sitemap.xml
