@@ -68,6 +68,14 @@
     @media(hover:none){.hero-visual:active:before{opacity:1;transform:scale(1.05);filter:blur(14px)}}
     @media(prefers-reduced-motion:reduce){.hero-visual:before,.hero-visual>img{transition:none}}
   </style>
+
+  <style>
+    .location-section{padding-left:clamp(24px,5vw,72px);padding-right:clamp(24px,5vw,72px)}
+    .location-section>.section-wrap{width:100%;max-width:1120px;margin-inline:auto}
+    .location-content{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px)}
+    .location-copy,.location-map{min-width:0}
+    @media(max-width:760px){.location-section{padding-left:6%;padding-right:6%}}
+  </style>
 </head>
 <body>
   <header class="site-header"><a class="brand" href="#inicio"><img class="brand-logo-symbol" src="fotos/logo-imagem.png" alt=""><img class="brand-logo-type" src="fotos/logo-texto.png" alt="Mult Peças Itaboa"></a><nav><a href="#sobre">A loja</a><a href="#redes">Redes sociais</a><a href="#localizacao">Onde estamos</a><a class="nav-cta" href="#contato">Fale com a equipe <span><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></nav></header>
