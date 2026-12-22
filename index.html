@@ -60,6 +60,14 @@
     .image-caption{left:50%;bottom:-1%;transform:translateX(-50%);border:1px solid rgba(16,24,32,.1);border-top:3px solid var(--orange);border-left:1px solid rgba(16,24,32,.1);border-radius:5px;background:rgba(255,255,255,.97);padding:10px 16px}
     @media(max-width:760px){.hero-visual{height:250px;margin:0 0 14px}.hero-visual:before{left:12%;top:4%;width:76%;height:82%}.hero-visual>img{width:82%;max-width:320px;height:100%;object-fit:contain;transform:none}.image-caption{left:50%;bottom:-8px;transform:translateX(-50%);padding:8px 13px}}
   </style>
+
+  <style>
+    .hero-visual:before{opacity:.68;transform:scale(.92);transition:opacity .35s ease,transform .4s ease,filter .35s ease}
+    .hero-visual>img{transition:filter .35s ease}
+    @media(hover:hover){.hero-visual:hover:before{opacity:1;transform:scale(1.08);filter:blur(14px)}.hero-visual:hover>img{filter:drop-shadow(0 24px 28px rgba(16,24,32,.18))}}
+    @media(hover:none){.hero-visual:active:before{opacity:1;transform:scale(1.05);filter:blur(14px)}}
+    @media(prefers-reduced-motion:reduce){.hero-visual:before,.hero-visual>img{transition:none}}
+  </style>
 </head>
 <body>
   <header class="site-header"><a class="brand" href="#inicio"><img class="brand-logo-symbol" src="fotos/logo-imagem.png" alt=""><img class="brand-logo-type" src="fotos/logo-texto.png" alt="Mult Peças Itaboa"></a><nav><a href="#sobre">A loja</a><a href="#redes">Redes sociais</a><a href="#localizacao">Onde estamos</a><a class="nav-cta" href="#contato">Fale com a equipe <span><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></nav></header>
