@@ -53,6 +53,13 @@
     .image-caption small{font-size:10px;color:var(--muted);margin-top:3px}
     @media(max-width:760px){.hero-visual{height:290px;margin:0 8px}.hero-visual>img{width:112%;height:100%}.image-caption{left:0;bottom:0;padding:8px 10px;gap:8px}.caption-icon{flex-basis:32px;width:32px;height:32px}.caption-icon img{width:22px;height:22px}.image-caption b{font-size:11px}.image-caption small{font-size:9px}}
   </style>
+  <style>
+    .hero-visual{height:460px}
+    .hero-visual:before{display:block;content:"";position:absolute;left:13%;top:6%;width:74%;height:82%;border:0;border-radius:50%;background:radial-gradient(ellipse at center,rgba(242,118,46,.14) 0,rgba(242,118,46,.055) 46%,transparent 74%);filter:blur(10px);z-index:0}
+    .hero-visual>img{width:128%;height:112%;transform:translate(-3%,-2%);filter:drop-shadow(0 20px 24px rgba(16,24,32,.14))}
+    .image-caption{left:50%;bottom:-1%;transform:translateX(-50%);border:1px solid rgba(16,24,32,.1);border-top:3px solid var(--orange);border-left:1px solid rgba(16,24,32,.1);border-radius:5px;background:rgba(255,255,255,.97);padding:10px 16px}
+    @media(max-width:760px){.hero-visual{height:310px;margin:0 0 12px}.hero-visual:before{left:12%;top:6%;width:76%;height:82%}.hero-visual>img{width:124%;height:112%;transform:translate(-2%,-2%)}.image-caption{left:50%;bottom:-12px;transform:translateX(-50%);padding:8px 13px}}
+  </style>
 </head>
 <body>
   <header class="site-header"><a class="brand" href="#inicio"><img class="brand-logo-symbol" src="fotos/logo-imagem.png" alt=""><img class="brand-logo-type" src="fotos/logo-texto.png" alt="Mult Peças Itaboa"></a><nav><a href="#sobre">A loja</a><a href="#redes">Redes sociais</a><a href="#localizacao">Onde estamos</a><a class="nav-cta" href="#contato">Fale com a equipe <span><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></nav></header>
