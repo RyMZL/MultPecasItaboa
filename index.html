@@ -102,6 +102,12 @@
   </style>
 
   <style>.store-hours small a{color:var(--ink);font-weight:700;text-decoration:underline;text-decoration-color:rgba(244,119,45,.65);text-underline-offset:2px}.store-hours small a:hover{color:var(--orange)}</style>
+
+  <style>
+    footer{flex-wrap:wrap}
+    .site-credit{flex:0 0 100%;margin-top:3px;text-align:right;font-size:9px;line-height:1.4;color:#85898c}
+    .site-credit strong{font-weight:600;color:#5f666c}
+  </style>
 </head>
 <body>
   <header class="site-header"><a class="brand" href="#inicio"><img class="brand-logo-symbol" src="fotos/logo-imagem.png" alt=""><img class="brand-logo-type" src="fotos/logo-texto.png" alt="Mult Peças Itaboa"></a><nav><a href="#sobre">A loja</a><a href="#redes">Redes sociais</a><a href="#localizacao">Onde estamos</a><a class="nav-cta" href="#contato">Fale com a equipe <span><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></nav></header>
@@ -131,7 +137,7 @@
         </div>
       </div>
     </section>
-</main><footer><a class="brand" href="#inicio"><img class="brand-logo-symbol" src="fotos/logo-imagem.png" alt=""><img class="brand-logo-type" src="fotos/logo-texto.png" alt="Mult Peças Itaboa"></a><span>Qualidade, confiança e preço justo desde 2021.</span><a href="#inicio">Voltar ao topo <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M6 11l6-6 6 6"/></svg></a></footer>
+</main><footer><a class="brand" href="#inicio"><img class="brand-logo-symbol" src="fotos/logo-imagem.png" alt=""><img class="brand-logo-type" src="fotos/logo-texto.png" alt="Mult Peças Itaboa"></a><span>Qualidade, confiança e preço justo desde 2021.</span><a href="#inicio">Voltar ao topo <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M6 11l6-6 6 6"/></svg></a><small class="site-credit">Site por: <strong>Ryan Müzel</strong></small></footer>
 <script>
 (function(){const card=document.querySelector('.store-hours');const status=document.querySelector('[data-store-status]');if(!card||!status)return;function update(){const parts=new Intl.DateTimeFormat('en-US',{timeZone:'America/Sao_Paulo',weekday:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).reduce((out,p)=>(out[p.type]=p.value,out),{});const day=['Mon','Tue','Wed','Thu','Fri','Sat'].includes(parts.weekday);const mins=Number(parts.hour)*60+Number(parts.minute);const open=day&&mins>=490&&mins<1110;card.dataset.open=String(open);status.textContent=open?'Aberto agora':'Fechado agora'}update();setInterval(update,60000)})();
 </script>
