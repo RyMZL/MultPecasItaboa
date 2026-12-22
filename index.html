@@ -18,7 +18,28 @@
     .location-button span{color:#f4772d}
     .location-map{min-height:330px;border:1px solid rgba(16,24,32,.12);overflow:hidden;background:#e8e5df}
     .location-map iframe{display:block;width:100%;height:100%;min-height:330px;border:0}
-    @media(max-width:760px){.location-section{padding-top:64px;padding-bottom:64px}.location-content{grid-template-columns:1fr;gap:28px;margin-top:28px}.location-map,.location-map iframe{min-height:280px}}
+    @media(max-width:760px){.location-section{padding:64px 6%}.location-content{grid-template-columns:1fr;gap:28px;margin-top:28px}.location-copy h2{font-size:clamp(34px,10vw,42px)}.location-map,.location-map iframe{min-height:280px}}
+  </style>
+  <style>
+    @media(max-width:760px){
+      .site-header{position:relative;height:auto;min-height:72px;display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding:12px 6% 0}
+      .site-header .brand{gap:6px}
+      .site-header .brand-logo-symbol{width:32px;height:30px}
+      .site-header .brand-logo-type{width:96px;height:26px}
+      .site-header nav{order:2;flex:1 0 100%;width:100%;margin:0 0 12px;display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:11px}
+      .site-header nav>a:not(.nav-cta){display:inline-flex;white-space:nowrap}
+      .site-header .nav-cta{position:absolute;top:12px;right:6%;padding:9px 10px;font-size:10px;white-space:nowrap}
+      .hero{min-height:0;padding:50px 6% 48px;gap:30px}
+      .hero h1{font-size:clamp(38px,12vw,48px);line-height:1.08}
+      .hero-actions{gap:12px;flex-wrap:wrap}
+      .hero-actions .button{display:inline-flex;align-items:center;justify-content:space-between;flex:1 1 185px;white-space:nowrap;padding:16px 15px}
+      .hero-actions .button span{display:inline-flex;flex:none;padding-left:10px}
+      .hero-actions .text-link{display:inline-flex;align-items:center;white-space:nowrap}
+      .hero-note{margin-top:25px}
+      .location-section{padding-left:6%;padding-right:6%}
+      .location-button span{display:inline-flex;align-items:center}
+      .location-button .ui-icon{width:16px;height:16px}
+    }
   </style>
   <style>.brand-logo-symbol,.brand-logo-type{display:block;flex:0 0 auto}</style>
 </head>
@@ -42,7 +63,7 @@
           <h2>Estamos por <em>aqui.</em></h2>
           <p>Venha conversar com a equipe e encontrar as peças para o seu veículo.</p>
           <address>Rua Ipiranga, 43<br>Itaboa, Ribeirão Branco — SP<br>CEP 18433-072</address>
-          <a class="location-button" href="https://www.google.com/maps/search/?api=1&query=Rua%20Ipiranga%2C%2043%2C%20Itaboa%2C%20Ribeir%C3%A3o%20Branco%2C%20SP%2C%2018433-072" target="_blank" rel="noopener noreferrer">Como chegar <span aria-hidden="true">↗</span></a>
+          <a class="location-button" href="https://www.google.com/maps/search/?api=1&query=Rua%20Ipiranga%2C%2043%2C%20Itaboa%2C%20Ribeir%C3%A3o%20Branco%2C%20SP%2C%2018433-072" target="_blank" rel="noopener noreferrer">Como chegar <span aria-hidden="true"><svg class="ui-icon" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
         </div>
         <div class="location-map">
           <iframe title="Mapa da Mult Peças Itaboa, Rua Ipiranga 43" src="https://maps.google.com/maps?q=Rua%20Ipiranga%2C%2043%2C%20Itaboa%2C%20Ribeir%C3%A3o%20Branco%2C%20SP%2C%2018433-072&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
